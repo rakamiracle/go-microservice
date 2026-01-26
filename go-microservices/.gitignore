@@ -1,0 +1,15 @@
+# Go
+/bin/
+/vendor/
+*.exe
+*.test
+*.out
+
+# Env
+.env
+
+# Docker
+*.log
+
+# OS
+.DS_Store
